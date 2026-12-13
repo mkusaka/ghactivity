@@ -22,7 +22,7 @@
 		"@inertiajs/react": "^3.9.1",
 		"@octokit/auth-app": "^8.2.0",
 		"@octokit/rest": "^22.0.0",
-		"@octokit/types": "^18.0.0",
+		"@octokit/types": "^19.0.0",
 		"feed": "^6.0.0",
 		"hono": "^4.13.13",
 		"lucide-react": "^1.0.0",
