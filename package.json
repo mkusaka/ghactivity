@@ -33,7 +33,7 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "1.72.1",
-		"@octokit/openapi-types": "29.0.1",
+		"@octokit/openapi-types": "30.0.0",
 		"@tailwindcss/vite": "4.3.5",
 		"@tanstack/redact": "0.3.1",
 		"@types/node": "26.6.11",
