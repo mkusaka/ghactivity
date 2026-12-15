@@ -24,7 +24,7 @@
 		"@octokit/rest": "^22.0.0",
 		"@octokit/types": "^19.0.0",
 		"feed": "^6.0.0",
-		"hono": "^4.13.13",
+		"hono": "^5.0.0",
 		"lucide-react": "^1.0.0",
 		"motion": "^15.0.0",
 		"react": "^19.0.0",
