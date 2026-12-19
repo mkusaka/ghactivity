@@ -32,11 +32,11 @@
 		"zod": "^4.0.17"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.72.1",
+		"@cloudflare/vite-plugin": "1.72.2",
 		"@octokit/openapi-types": "30.0.0",
 		"@tailwindcss/vite": "4.3.5",
 		"@tanstack/redact": "0.3.1",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.1",
@@ -46,6 +46,6 @@
 		"vite": "8.4.2",
 		"vite-ssr-components": "0.9.0",
 		"vitest": "5.1.2",
-		"wrangler": "4.172.1"
+		"wrangler": "4.173.1"
 	}
 }
