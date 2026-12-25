@@ -32,7 +32,7 @@
 		"zod": "^4.0.17"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.72.3",
+		"@cloudflare/vite-plugin": "2.2.0",
 		"@octokit/openapi-types": "30.0.0",
 		"@tailwindcss/vite": "4.3.5",
 		"@tanstack/redact": "0.3.1",
