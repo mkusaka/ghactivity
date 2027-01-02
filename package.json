@@ -17,7 +17,7 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@cf-wasm/og": "^0.5.0",
+		"@cf-wasm/og": "^0.8.0",
 		"@hono/inertia": "^0.8.1",
 		"@inertiajs/react": "^3.9.1",
 		"@octokit/auth-app": "^8.2.0",
